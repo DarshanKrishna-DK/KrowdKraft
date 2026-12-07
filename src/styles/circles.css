@@ -13,7 +13,7 @@
   --stage-rx: 0deg;
   --stage-ry: 0deg;
   position: relative;
-  width: min(940px, 100%);
+  width: min(1100px, 100%);
   margin: 40px auto 0;
   padding-bottom: 44px;
   perspective: 1400px;
@@ -67,7 +67,7 @@
   height: 100%;
   flex-direction: column;
   gap: 9px;
-  padding: 15px 16px 13px;
+  padding: 16px 20px 14px;
   border: 1px solid #b56e9440;
   border-radius: 16px;
   background:
@@ -80,7 +80,7 @@
     0 2px 0 #0b080e;
 }
 .pass-amigos .pass-face {
-  padding: 18px 18px 15px;
+  padding: 20px 22px 16px;
   border-color: #b56e94;
   background:
     radial-gradient(ellipse at 50% 0, #b56e9440, transparent 58%),
@@ -148,11 +148,11 @@
 .pass-art {
   display: block;
   width: 100%;
-  height: 76px;
+  height: 70px;
   image-rendering: pixelated;
 }
 .pass-amigos .pass-art {
-  height: 88px;
+  height: 80px;
 }
 .pass-kicker {
   margin: 4px 0 0;
@@ -169,13 +169,13 @@
   margin: 0;
   color: #f6ece8;
   font-family: var(--font-display), Georgia, serif;
-  font-size: clamp(21px, 1.9vw, 26px);
+  font-size: clamp(22px, 2vw, 27px);
   font-weight: 400;
   line-height: 1.05;
 }
 .pass-amigos h3 {
   color: #ffc6df;
-  font-size: clamp(23px, 2.2vw, 29px);
+  font-size: clamp(24px, 2.4vw, 31px);
 }
 .pass-promise {
   margin: -4px 0 0;
@@ -189,8 +189,8 @@
 .pass-who {
   margin: 0;
   color: #f4d9dfb8;
-  font-size: 12.5px;
-  line-height: 1.55;
+  font-size: 13px;
+  line-height: 1.5;
 }
 .pass ul {
   display: grid;
@@ -206,8 +206,8 @@
   gap: 10px;
   align-items: start;
   color: #f6ece8;
-  font-size: 12px;
-  line-height: 1.45;
+  font-size: 12.5px;
+  line-height: 1.4;
 }
 .pass li svg {
   margin-top: 2px;
