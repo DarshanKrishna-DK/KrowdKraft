@@ -13,16 +13,17 @@
   --stage-rx: 0deg;
   --stage-ry: 0deg;
   position: relative;
-  margin-top: 44px;
-  padding-bottom: 54px;
+  width: min(940px, 100%);
+  margin: 40px auto 0;
+  padding-bottom: 44px;
   perspective: 1400px;
 }
 .pass-floor {
   position: absolute;
   left: 50%;
   bottom: 0;
-  width: min(1040px, 96%);
-  height: 150px;
+  width: 100%;
+  height: 120px;
   border-radius: 50%;
   transform: translateX(-50%) rotateX(72deg);
   background:
@@ -38,7 +39,7 @@
   display: grid;
   grid-template-columns: minmax(0, 1fr) minmax(0, 1.14fr) minmax(0, 1fr);
   align-items: end;
-  gap: clamp(14px, 2vw, 26px);
+  gap: clamp(12px, 1.6vw, 20px);
   transform-style: preserve-3d;
   transform: rotateX(var(--stage-rx)) rotateY(var(--stage-ry));
   transition: transform 0.5s cubic-bezier(0.22, 0.8, 0.28, 1);
@@ -58,15 +59,15 @@
 }
 .pass-amigos {
   transform: translateZ(20px);
-  margin-bottom: 26px;
+  margin-bottom: 20px;
 }
 .pass-face {
   position: relative;
   display: flex;
   height: 100%;
   flex-direction: column;
-  gap: 11px;
-  padding: 18px 20px 16px;
+  gap: 9px;
+  padding: 15px 16px 13px;
   border: 1px solid #b56e9440;
   border-radius: 16px;
   background:
@@ -79,7 +80,7 @@
     0 2px 0 #0b080e;
 }
 .pass-amigos .pass-face {
-  padding: 22px 24px 18px;
+  padding: 18px 18px 15px;
   border-color: #b56e94;
   background:
     radial-gradient(ellipse at 50% 0, #b56e9440, transparent 58%),
@@ -147,11 +148,11 @@
 .pass-art {
   display: block;
   width: 100%;
-  height: 96px;
+  height: 76px;
   image-rendering: pixelated;
 }
 .pass-amigos .pass-art {
-  height: 112px;
+  height: 88px;
 }
 .pass-kicker {
   margin: 4px 0 0;
@@ -168,13 +169,13 @@
   margin: 0;
   color: #f6ece8;
   font-family: var(--font-display), Georgia, serif;
-  font-size: clamp(26px, 2.3vw, 32px);
+  font-size: clamp(21px, 1.9vw, 26px);
   font-weight: 400;
   line-height: 1.05;
 }
 .pass-amigos h3 {
   color: #ffc6df;
-  font-size: clamp(28px, 2.7vw, 38px);
+  font-size: clamp(23px, 2.2vw, 29px);
 }
 .pass-promise {
   margin: -4px 0 0;
@@ -188,14 +189,14 @@
 .pass-who {
   margin: 0;
   color: #f4d9dfb8;
-  font-size: 13.5px;
-  line-height: 1.6;
+  font-size: 12.5px;
+  line-height: 1.55;
 }
 .pass ul {
   display: grid;
-  gap: 10px;
+  gap: 8px;
   margin: 2px 0 0;
-  padding: 14px 0 0;
+  padding: 12px 0 0;
   list-style: none;
   border-top: 1px solid #f4d9df1a;
 }
@@ -205,7 +206,7 @@
   gap: 10px;
   align-items: start;
   color: #f6ece8;
-  font-size: 13px;
+  font-size: 12px;
   line-height: 1.45;
 }
 .pass li svg {
